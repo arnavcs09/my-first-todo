@@ -17,7 +17,7 @@ function List() {
       //setUserData(userData.find((val:any) => val.id = id))
      // const index : number = userData.findIndex((val: any) => val.id == id)
      const updateduser = userData.map((i: number , val:any) => {
-      console.log('from edit', id)
+      console.log('from edit', id, i)
       if(val.id == id){
         return {...val, name: name, body: body}
       }else{
